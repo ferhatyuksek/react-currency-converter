@@ -1,0 +1,44 @@
+.amount {
+  margin-right: 20px;
+  padding: 8px;
+  font-size: 18px;
+}
+.result {
+  padding: 8px;
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+.fromCurrency {
+  padding: 10px;
+  margin-right: 20px;
+  font-size: 15px;
+}
+
+.toFromCurrency {
+  padding: 10px;
+  margin-left: 20px;
+  font-size: 15px;
+}
+.arrowİcon {
+  height: 30px;
+  width: 30px;
+}
+
+.container {
+  border: 2px solid #fff;
+  padding: 80px;
+  border-radius: 10px;
+}
+
+.turn {
+  padding: 8px;
+  margin-top: 20px;
+  font-weight: 900;
+  width: 20%;
+}
+
+.turn:hover {
+  background-color: rgb(103, 48, 154);
+  font-weight: 900;
+}
